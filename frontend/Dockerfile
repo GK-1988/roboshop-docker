@@ -1,4 +1,5 @@
 FROM nginx:1.26
+EXPOSE 80
 RUN rm -rf /usr/share/nginx/html/*
 RUN rm -rf /etc/nginx/nginx.conf
 RUN rm -rf /etc/nginx/conf.d/default.conf
