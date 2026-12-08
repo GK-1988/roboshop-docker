@@ -11,5 +11,5 @@ ENV USER_HOST="user"
 ENV USER_PORT="8080"
 ENV AMQP_HOST="rabbitmq"
 ENV AMQP_USER="roboshop"
-ENV AMQP_PASSWORD="roboshop123"
+ENV AMQP_PASS="roboshop123"
     
